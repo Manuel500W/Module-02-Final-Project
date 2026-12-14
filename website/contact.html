@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Kachi Studio</title>
+  <meta name="description" content="Contact Kachi Studio by email, phone or WhatsApp, or send a project enquiry using the form.">
+  <meta name="author" content="Kachi Studio">
+  <link rel="icon" href="images/kachi-mark.svg" type="image/svg+xml">
+</head>
+<body id="top">
+  <a href="#main">Skip to main content</a>
+  <header>
+    <p><strong>KACHI STUDIO</strong> &ndash; Websites and web apps, built to perform.</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="pages/application.html">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Contact</h1>
+    <p>Tell us about your project and we will reply by your preferred method.</p>
+    <section aria-labelledby="details">
+      <h2 id="details">Contact details</h2>
+      <address>
+        Email: <a href="mailto:kachistudio2025@yahoo.com">kachistudio2025@yahoo.com</a><br>
+        Phone: <a href="tel:+2347030030564">+234 703 003 0563</a><br>
+        WhatsApp: <a href="https://wa.me/2347030030564">Message Kachi Studio on WhatsApp</a>
+      </address>
+    </section>
+    <section aria-labelledby="enquiry-form">
+      <h2 id="enquiry-form">Send an enquiry</h2>
+      <p>Fields marked <strong>(required)</strong> must be completed.</p>
+      <!-- ponytail: no backend in an HTML-only project, so mailto hands the message to the visitor's email app -->
+      <form action="mailto:kachistudio@outlook.com" method="post" enctype="text/plain">
+        <fieldset>
+          <legend>Your details</legend>
+          <p>
+            <label for="name">Full name (required)</label><br>
+            <input type="text" id="name" name="name" required minlength="2" maxlength="80" autocomplete="name">
+          </p>
+          <p>
+            <label for="email">Email address (required)</label><br>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </p>
+          <p>
+            <label for="phone">Phone number (optional)</label><br>
+            <input type="tel" id="phone" name="phone" pattern="\+?[0-9 ]{7,15}" title="7 to 15 digits; spaces and a leading + are allowed" autocomplete="tel" aria-describedby="phone-hint">
+            <br><small id="phone-hint">Example: +234 703 000 0000</small>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Your project</legend>
+          <p>
+            <label for="service">Service needed (required)</label><br>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option value="website">Business website</option>
+              <option value="web-app">Web application</option>
+              <option value="store">Online store</option>
+              <option value="redesign">Redesign</option>
+              <option value="unsure">Not sure yet</option>
+            </select>
+          </p>
+          <p>
+            <label for="message">Project details (required, 20 to 1000 characters)</label><br>
+            <textarea id="message" name="message" rows="6" cols="50" required minlength="20" maxlength="1000"></textarea>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Preferred way to reply (required)</legend>
+          <p>
+            <input type="radio" id="reply-email" name="reply-method" value="email" required checked>
+            <label for="reply-email">Email</label>
+          </p>
+          <p>
+            <input type="radio" id="reply-phone" name="reply-method" value="phone" required>
+            <label for="reply-phone">Phone call</label>
+          </p>
+          <p>
+            <input type="radio" id="reply-whatsapp" name="reply-method" value="whatsapp" required>
+            <label for="reply-whatsapp">WhatsApp</label>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Permissions</legend>
+          <p>
+            <input type="checkbox" id="consent" name="consent" value="yes" required>
+            <label for="consent">I agree that Kachi Studio may contact me about this enquiry (required).</label>
+          </p>
+          <p>
+            <input type="checkbox" id="updates" name="updates" value="yes">
+            <label for="updates">Send me occasional studio news (optional).</label>
+          </p>
+        </fieldset>
+        <p><button type="submit">Send enquiry</button></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kachi Studio. Email: <a href="mailto:kachistudio2025@yahoo.com">kachistudio2025@yahoo.com</a></p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>

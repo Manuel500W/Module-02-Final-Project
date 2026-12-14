@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Kachi Studio</title>
+  <meta name="description" content="Studio notes from Kachi Studio on semantic HTML, planning a website and deploying it to the web.">
+  <meta name="author" content="Kachi Studio">
+  <link rel="icon" href="images/kachi-mark.svg" type="image/svg+xml">
+</head>
+<body id="top">
+  <a href="#main">Skip to main content</a>
+  <header>
+    <p><strong>KACHI STUDIO</strong> &ndash; Websites and web apps, built to perform.</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="pages/application.html">Apply</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Studio notes</h1>
+    <p>Short, practical articles on building for the web.</p>
+    <nav aria-label="Articles on this page">
+      <h2>In this blog</h2>
+      <ol>
+        <li><a href="#post-html">Why we start every site with plain HTML</a></li>
+        <li><a href="#post-questions">Five questions to answer before you commission a website</a></li>
+        <li><a href="#post-deploy">From repository to live URL</a></li>
+      </ol>
+    </nav>
+    <article id="post-html">
+      <header>
+        <h2>Why we start every site with plain HTML</h2>
+        <p>Published <time datetime="2026-11-02">2 November 2026</time> by Kachi Studio</p>
+      </header>
+      <p>Before we choose colours or fonts, we write the page in plain HTML. Elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code> and <code>&lt;footer&gt;</code> tell browsers, search engines and screen readers what each part of the page is for.</p>
+      <p>A page that is clear without any styling works for the widest range of people. Styling then <em>improves</em> a good structure instead of hiding a weak one.</p>
+    </article>
+    <article id="post-questions">
+      <header>
+        <h2>Five questions to answer before you commission a website</h2>
+        <p>Published <time datetime="2026-11-23">23 November 2026</time> by Kachi Studio</p>
+      </header>
+      <p>A short brief saves weeks. Write down your answers to these questions:</p>
+      <ol>
+        <li>Who is the site for?</li>
+        <li>What should a visitor do first?</li>
+        <li>What content do you already have?</li>
+        <li>When do you need it live?</li>
+        <li>Who will keep it up to date?</li>
+      </ol>
+    </article>
+    <article id="post-deploy">
+      <header>
+        <h2>From repository to live URL</h2>
+        <p>Published <time datetime="2026-12-07">7 December 2026</time> by Kachi Studio</p>
+      </header>
+      <p>Our code lives in a Git repository. Front ends are deployed to <a href="https://vercel.com">Vercel</a>, servers to <a href="https://render.com">Render</a>, and data is stored in <a href="https://www.mongodb.com/atlas">MongoDB Atlas</a>. Each push to the repository can update the live site.</p>
+      <p>Read <a href="services.html#how-it-runs">how a project runs</a> to see where deployment fits.</p>
+    </article>
+    <aside aria-labelledby="sound">
+      <h2 id="sound">From the studio: a sound sample</h2>
+      <figure>
+        <figcaption>The two-note chime we use in demo apps for new-message alerts.</figcaption>
+        <audio controls src="media/chime.wav">Your browser does not support audio. <a href="media/chime.wav">Download the chime (WAV)</a>.</audio>
+      </figure>
+      <p>Transcript: a soft two-note chime, a lower note followed by a higher one, about one second long. There is no speech.</p>
+    </aside>
+  </main>
+  <footer>
+    <p>&copy; 2026 Kachi Studio. Email: <a href="mailto:kachistudio2025@yahoo.com">kachistudio2025@yahoo.com</a></p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>
